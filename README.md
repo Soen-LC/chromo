@@ -10,6 +10,13 @@ https://files.jrcan.dev/
 User : chromuseum
 passwords : adminsudoSOYTM2008
 
+PostgreSQL :
+https://chromuseum.jrcan.dev/adminer/
+Database name : chromuseum
+Database host : database
+User database : chromuseum
+Password database : Lb9khOmT0xMn
+
 Charte Graph :
 Voici une proposition de base pour une charte graphique futuriste, que vous pouvez adapter selon le secteur du site.
 
