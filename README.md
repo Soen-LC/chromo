@@ -5,6 +5,10 @@ Wireframe/maquette:
 lien:
 https://chromuseum.jrcan.dev/
 
+Fichier:
+https://files.jrcan.dev/
+User : chromuseum
+passwords : adminsudoSOYTM2008
 
 Charte Graph :
 Voici une proposition de base pour une charte graphique futuriste, que vous pouvez adapter selon le secteur du site.
