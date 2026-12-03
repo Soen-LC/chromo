@@ -6,9 +6,9 @@ rollers/skateboard néon (possibilité de slider sur les murs)
 baskets adaptatives (réglages pointure, maintien, confort)
 semelles recouvrantes (recouvrent le pied intégralement lors du contact avec le plat du pied)
 tuba de surface (s'étire de plus en plus quand l'utilisateur va plus profondément)
-X équipements de protection absorbante (genouillères, coudières, protège tibias, casques de rugby, casques de boxe, etc...)
+X équipements de protection absorbante (ex : genouillères, coudières, protège tibias, casques de rugby, casques de boxe, etc...)
 sac de secours alpinisme température adaptative
-X balle/volant électronique (affiche la vitesse sur un support et affiche sa localisation)
+X balle/volant électronique (affiche la vitesse sur un support et affiche sa localisation) (ex : balle de tennis, volant de badminton, balle de golf, etc...)
 pâte en magnésie (remplace la poudre)
 canne à pêche radar
 raquette pickleball face adhésive (bouton pour lâcher la balle collée à la raquette)
